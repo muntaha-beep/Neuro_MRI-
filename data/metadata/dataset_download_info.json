@@ -1,0 +1,16 @@
+{
+  "downloaded_utc": "2026-12-04T08:03:40+00:00",
+  "datasets": {
+    "alzheimer": {
+      "title": "Alzheimer's Disease MRI Dataset (original + augmented)",
+      "kaggle_url": "https://www.kaggle.com/datasets/uraninjo/augmented-alzheimer-mri-dataset",
+      "kaggle_handle": "uraninjo/augmented-alzheimer-mri-dataset",
+      "raw_folder": "data/raw/alzheimer",
+      "n_files": 40384,
+      "n_image_files": 40384,
+      "extension_counts": {
+        ".jpg": 40384
+      }
+    }
+  }
+}
